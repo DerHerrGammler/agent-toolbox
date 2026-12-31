@@ -1,0 +1,37 @@
+{
+    "$schema": "./node_modules/oxfmt/configuration_schema.json",
+    "experimentalOperatorPosition": "end",
+    "printWidth": 100,
+    "tabWidth": 4,
+    "useTabs": false,
+    "semi": true,
+    "singleQuote": false,
+    "quoteProps": "consistent",
+    "jsxSingleQuote": false,
+    "trailingComma": "all",
+    "bracketSpacing": true,
+    "objectWrap": "preserve",
+    "bracketSameLine": false,
+    "arrowParens": "always",
+    "proseWrap": "preserve",
+    "htmlWhitespaceSensitivity": "strict",
+    "vueIndentScriptAndStyle": false,
+    "endOfLine": "lf",
+    "embeddedLanguageFormatting": "auto",
+    "singleAttributePerLine": false,
+    "ignorePatterns": ["dist", "coverage"],
+    "associations": [],
+    "astro": false,
+    "insertFinalNewline": true,
+    "jsdoc": false,
+    "overrides": [],
+    "sortImports": {
+        "partitionByComment": true,
+        "sortSideEffects": false
+    },
+    "sortPackageJson": {
+        "sortScripts": false
+    },
+    "sortTailwindcss": false,
+    "svelte": false
+}

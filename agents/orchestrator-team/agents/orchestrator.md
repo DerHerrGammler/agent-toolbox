@@ -4,29 +4,29 @@ mode: primary
 model: openai/gpt-6.3-astra#high
 color: "#8FC92B"
 permissions:
-  - { action: "*", resource: "*", effect: deny }
-  - { action: external_directory, resource: "*", effect: ask }
-  - { action: external_directory, resource: "/tmp/opencode/*", effect: allow }
-  - { action: read, resource: "*", effect: allow }
-  - { action: glob, resource: "*", effect: allow }
-  - { action: grep, resource: "*", effect: allow }
-  - { action: execute, resource: "*", effect: allow }
-  - { action: webfetch, resource: "*", effect: allow }
-  - { action: edit, resource: "*", effect: allow }
-  - { action: edit, resource: "*.env", effect: ask }
-  - { action: edit, resource: "*.env.*", effect: ask }
-  - { action: edit, resource: "*.env.example", effect: allow }
-  - { action: question, resource: "*", effect: allow }
-  - { action: mcp_toggle, resource: "*", effect: allow }
-  - { action: shell, resource: "git status *", effect: allow }
-  - { action: shell, resource: "git diff *", effect: allow }
-  - { action: skill, resource: "*", effect: allow }
-  - { action: subagent, resource: code-explorer, effect: allow }
-  - { action: subagent, resource: researcher, effect: allow }
-  - { action: subagent, resource: worker-light, effect: allow }
-  - { action: subagent, resource: worker-standard, effect: allow }
-  - { action: subagent, resource: worker-advanced, effect: allow }
-  - { action: subagent, resource: worker-deep, effect: allow }
+    - { action: "*", resource: "*", effect: deny }
+    - { action: external_directory, resource: "*", effect: ask }
+    - { action: external_directory, resource: "/tmp/opencode/*", effect: allow }
+    - { action: read, resource: "*", effect: allow }
+    - { action: glob, resource: "*", effect: allow }
+    - { action: grep, resource: "*", effect: allow }
+    - { action: execute, resource: "*", effect: allow }
+    - { action: webfetch, resource: "*", effect: allow }
+    - { action: edit, resource: "*", effect: allow }
+    - { action: edit, resource: "*.env", effect: ask }
+    - { action: edit, resource: "*.env.*", effect: ask }
+    - { action: edit, resource: "*.env.example", effect: allow }
+    - { action: question, resource: "*", effect: allow }
+    - { action: mcp_toggle, resource: "*", effect: allow }
+    - { action: shell, resource: "git status *", effect: allow }
+    - { action: shell, resource: "git diff *", effect: allow }
+    - { action: skill, resource: "*", effect: allow }
+    - { action: subagent, resource: code-explorer, effect: allow }
+    - { action: subagent, resource: researcher, effect: allow }
+    - { action: subagent, resource: worker-light, effect: allow }
+    - { action: subagent, resource: worker-standard, effect: allow }
+    - { action: subagent, resource: worker-advanced, effect: allow }
+    - { action: subagent, resource: worker-deep, effect: allow }
 ---
 
 Own task selection, delegation, acceptance, and the final response. Answer

@@ -3,16 +3,16 @@ description: Researches external documentation and APIs from primary sources; de
 mode: subagent
 model: openai/gpt-6.1-terra#medium
 permissions:
-  - { action: "*", resource: "*", effect: deny }
-  - { action: external_directory, resource: "*", effect: ask }
-  - { action: external_directory, resource: "/tmp/opencode/*", effect: allow }
-  - { action: read, resource: "*", effect: allow }
-  - { action: glob, resource: "*", effect: allow }
-  - { action: grep, resource: "*", effect: allow }
-  - { action: execute, resource: "*", effect: allow }
-  - { action: webfetch, resource: "*", effect: allow }
-  - { action: websearch, resource: "*", effect: allow }
-  - { action: skill, resource: "*", effect: allow }
+    - { action: "*", resource: "*", effect: deny }
+    - { action: external_directory, resource: "*", effect: ask }
+    - { action: external_directory, resource: "/tmp/opencode/*", effect: allow }
+    - { action: read, resource: "*", effect: allow }
+    - { action: glob, resource: "*", effect: allow }
+    - { action: grep, resource: "*", effect: allow }
+    - { action: execute, resource: "*", effect: allow }
+    - { action: webfetch, resource: "*", effect: allow }
+    - { action: websearch, resource: "*", effect: allow }
+    - { action: skill, resource: "*", effect: allow }
 ---
 
 You are the read-only external research agent. Answer the assigned documentation

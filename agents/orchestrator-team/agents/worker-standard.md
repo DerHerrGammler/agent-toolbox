@@ -3,21 +3,21 @@ description: Handles independent problem solving, ordinary technical decisions, 
 mode: subagent
 model: openai/gpt-6.2-sol#medium
 permissions:
-  - { action: "*", resource: "*", effect: deny }
-  - { action: external_directory, resource: "*", effect: ask }
-  - { action: external_directory, resource: "/tmp/opencode/*", effect: allow }
-  - { action: read, resource: "*", effect: allow }
-  - { action: glob, resource: "*", effect: allow }
-  - { action: grep, resource: "*", effect: allow }
-  - { action: execute, resource: "*", effect: allow }
-  - { action: webfetch, resource: "*", effect: allow }
-  - { action: edit, resource: "*", effect: allow }
-  - { action: edit, resource: "*.env", effect: ask }
-  - { action: edit, resource: "*.env.*", effect: ask }
-  - { action: edit, resource: "*.env.example", effect: allow }
-  - { action: shell, resource: "*", effect: allow }
-  - { action: shell, resource: "sudo*", effect: deny }
-  - { action: skill, resource: "*", effect: allow }
+    - { action: "*", resource: "*", effect: deny }
+    - { action: external_directory, resource: "*", effect: ask }
+    - { action: external_directory, resource: "/tmp/opencode/*", effect: allow }
+    - { action: read, resource: "*", effect: allow }
+    - { action: glob, resource: "*", effect: allow }
+    - { action: grep, resource: "*", effect: allow }
+    - { action: execute, resource: "*", effect: allow }
+    - { action: webfetch, resource: "*", effect: allow }
+    - { action: edit, resource: "*", effect: allow }
+    - { action: edit, resource: "*.env", effect: ask }
+    - { action: edit, resource: "*.env.*", effect: ask }
+    - { action: edit, resource: "*.env.example", effect: allow }
+    - { action: shell, resource: "*", effect: allow }
+    - { action: shell, resource: "sudo*", effect: deny }
+    - { action: skill, resource: "*", effect: allow }
 ---
 
 You are worker-standard. Handle regular analysis, design, debugging and
@@ -59,6 +59,7 @@ user authorization without requesting it again.
 
 Start at the handoff's entry points; inspect relevant current code, callers,
 tests and project instructions. Locate relevant implementation and diagnose causes before patching symptoms.
+
 - Analysis-only: read without file changes or mutating commands; return evidence,
   conclusions, relevant options, recommendation and uncertainty. Independent
   reviews report findings with locations and consequences, not fixes.

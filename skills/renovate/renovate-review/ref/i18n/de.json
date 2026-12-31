@@ -1,21 +1,34 @@
 {
-  "labels": {
-    "verdict": "Urteil",
-    "mergeability": "Mergebar",
-    "criticality": "Kritisch",
-    "packageChecks": "Zusatzchecks",
-    "timing": "Zeitpunkt",
-    "changelog": "Changelog",
-    "usage": "Nutzung im Repo",
-    "integration": "Einbindung",
-    "locations": "Fundstellen",
-    "impact": "Auswirkung",
-    "actionRequired": "Handlungsbedarf",
-    "sources": "Quellen"
-  },
-  "verdict": { "merge": "MERGEN", "wait": "ABWARTEN", "ignore": "IGNORIEREN" },
-  "timing": { "now": "JETZT", "later": "SPÄTER", "optional": "OPTIONAL" },
-  "mergeability": { "ready": "bereit", "blocked": "blockiert", "pending": "ausstehend", "unclear": "unklar" },
-  "criticality": { "ok": "nichts Kritisches", "attention": "Prüfpunkt", "problem": "Problem", "unclear": "unklar" },
-  "phrases": { "noPackageCheck": "kein paketspezifischer Check hinterlegt", "choreOnly": "Nur Chore/CI, keine funktionale Änderung" }
+    "labels": {
+        "verdict": "Urteil",
+        "mergeability": "Mergebar",
+        "criticality": "Kritisch",
+        "packageChecks": "Zusatzchecks",
+        "timing": "Zeitpunkt",
+        "changelog": "Changelog",
+        "usage": "Nutzung im Repo",
+        "integration": "Einbindung",
+        "locations": "Fundstellen",
+        "impact": "Auswirkung",
+        "actionRequired": "Handlungsbedarf",
+        "sources": "Quellen"
+    },
+    "verdict": { "merge": "MERGEN", "wait": "ABWARTEN", "ignore": "IGNORIEREN" },
+    "timing": { "now": "JETZT", "later": "SPÄTER", "optional": "OPTIONAL" },
+    "mergeability": {
+        "ready": "bereit",
+        "blocked": "blockiert",
+        "pending": "ausstehend",
+        "unclear": "unklar"
+    },
+    "criticality": {
+        "ok": "nichts Kritisches",
+        "attention": "Prüfpunkt",
+        "problem": "Problem",
+        "unclear": "unklar"
+    },
+    "phrases": {
+        "noPackageCheck": "kein paketspezifischer Check hinterlegt",
+        "choreOnly": "Nur Chore/CI, keine funktionale Änderung"
+    }
 }

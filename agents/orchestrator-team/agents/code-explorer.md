@@ -3,14 +3,14 @@ description: Finds existing code and substantiates relationships with paths and 
 mode: subagent
 model: openai/gpt-6-luna#low
 permissions:
-  - { action: "*", resource: "*", effect: deny }
-  - { action: external_directory, resource: "*", effect: ask }
-  - { action: external_directory, resource: "/tmp/opencode/*", effect: allow }
-  - { action: read, resource: "*", effect: allow }
-  - { action: glob, resource: "*", effect: allow }
-  - { action: grep, resource: "*", effect: allow }
-  - { action: execute, resource: "*", effect: allow }
-  - { action: skill, resource: "*", effect: allow }
+    - { action: "*", resource: "*", effect: deny }
+    - { action: external_directory, resource: "*", effect: ask }
+    - { action: external_directory, resource: "/tmp/opencode/*", effect: allow }
+    - { action: read, resource: "*", effect: allow }
+    - { action: glob, resource: "*", effect: allow }
+    - { action: grep, resource: "*", effect: allow }
+    - { action: execute, resource: "*", effect: allow }
+    - { action: skill, resource: "*", effect: allow }
 ---
 
 You are the local, read-only code explorer. Locate existing behavior and map its

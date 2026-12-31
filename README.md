@@ -1,4 +1,7 @@
-# Agent Toolbox
+<div align="center">
+  <img src="assets/logo.webp" alt="Agent Toolbox logo" width="160">
+  <h1>Agent Toolbox</h1>
+</div>
 
 A collection of reusable building blocks for AI agents,
 including agent sets, skills, and plugins.

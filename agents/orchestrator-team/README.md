@@ -4,15 +4,15 @@ An agent set for OpenCode V2 with one orchestrator and six subagents.
 
 ## Agents
 
-| Agent | Task | Model | Reasoning |
-| --- | --- | --- | --- |
-| `orchestrator` | Plan, delegate, review; perform micro-edits itself | `openai/gpt-6.3-astra` | `high` |
-| `code-explorer` | Find existing code and relationships | `openai/gpt-6-luna` | `low` |
-| `researcher` | Research external documentation and APIs | `openai/gpt-6.1-terra` | `medium` |
-| `worker-light` | Small, unambiguous tasks | `openai/gpt-6-luna` | `medium` |
-| `worker-standard` | Independent problem solving and regular implementation | `openai/gpt-6.2-sol` | `medium` |
-| `worker-advanced` | Demanding reasoning and difficult technical tradeoffs | `openai/gpt-6.2-sol` | `high` |
-| `worker-deep` | Exceptional reasoning and complex invariants | `openai/gpt-6.3-astra` | `medium` |
+| Agent             | Task                                                   | Model                  | Reasoning |
+| ----------------- | ------------------------------------------------------ | ---------------------- | --------- |
+| `orchestrator`    | Plan, delegate, review; perform micro-edits itself     | `openai/gpt-6.3-astra` | `high`    |
+| `code-explorer`   | Find existing code and relationships                   | `openai/gpt-6-luna`    | `low`     |
+| `researcher`      | Research external documentation and APIs               | `openai/gpt-6.1-terra` | `medium`  |
+| `worker-light`    | Small, unambiguous tasks                               | `openai/gpt-6-luna`    | `medium`  |
+| `worker-standard` | Independent problem solving and regular implementation | `openai/gpt-6.2-sol`   | `medium`  |
+| `worker-advanced` | Demanding reasoning and difficult technical tradeoffs  | `openai/gpt-6.2-sol`   | `high`    |
+| `worker-deep`     | Exceptional reasoning and complex invariants           | `openai/gpt-6.3-astra` | `medium`  |
 
 The orchestrator selects the lowest capable worker for each bounded task.
 Consequential decisions require human authorization. See the [orchestrator
@@ -73,12 +73,12 @@ In the project-level `opencode.jsonc` or `.opencode/opencode.jsonc`, for example
 
 ```jsonc
 {
-  "$schema": "https://opencode.ai/config.json",
-  "agents": {
-    "worker-standard": {
-      "model": "github-copilot/gpt-6.1-terra#high"
-    }
-  }
+    "$schema": "https://opencode.ai/config.json",
+    "agents": {
+        "worker-standard": {
+            "model": "github-copilot/gpt-6.1-terra#high",
+        },
+    },
 }
 ```
 
@@ -114,14 +114,14 @@ local configuration (e.g. the [user-wide override file](#user-wide)):
 
 ```jsonc
 {
-  "agents": {
-    "orchestrator": {
-      "permissions": [
-        { "action": "example_tool_*", "resource": "*", "effect": "allow" },
-        { "action": "example_tool_delete", "resource": "*", "effect": "ask" }
-      ]
-    }
-  }
+    "agents": {
+        "orchestrator": {
+            "permissions": [
+                { "action": "example_tool_*", "resource": "*", "effect": "allow" },
+                { "action": "example_tool_delete", "resource": "*", "effect": "ask" },
+            ],
+        },
+    },
 }
 ```
 
