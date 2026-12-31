@@ -1,0 +1,21 @@
+{
+  "labels": {
+    "verdict": "Verdict",
+    "mergeability": "Mergeable",
+    "criticality": "Critical",
+    "packageChecks": "Package checks",
+    "timing": "Timing",
+    "changelog": "Changelog",
+    "usage": "Usage in repo",
+    "integration": "Integration",
+    "locations": "Locations",
+    "impact": "Impact",
+    "actionRequired": "Action required",
+    "sources": "Sources"
+  },
+  "verdict": { "merge": "merge", "wait": "wait", "ignore": "ignore" },
+  "timing": { "now": "now", "later": "later", "optional": "optional" },
+  "mergeability": { "ready": "ready", "blocked": "blocked", "pending": "pending", "unclear": "unclear" },
+  "criticality": { "ok": "nothing critical", "attention": "attention point", "problem": "problem", "unclear": "unclear" },
+  "phrases": { "noPackageCheck": "no package-specific check registered", "choreOnly": "Chore/CI only, no functional changes" }
+}
