@@ -1,4 +1,5 @@
 ---
+# version: "0.2.0"
 description: Handles independent problem solving, ordinary technical decisions, systematic debugging, and regular implementation.
 mode: subagent
 model: openai/gpt-6.2-sol#medium

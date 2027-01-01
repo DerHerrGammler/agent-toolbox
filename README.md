@@ -54,11 +54,11 @@ mkdir -p ~/.agents/skills
 cp -r skills/renovate/renovate-review ~/.agents/skills/
 
 # Link one skill
-ln -s "$(pwd)/skills/renovate/renovate-review" \
+ln -sT "$(pwd)/skills/renovate/renovate-review" \
   ~/.agents/skills/renovate-review
 
 # Link the complete skills directory
-ln -s "$(pwd)/skills" ~/.agents/skills/agent-toolbox
+ln -sT "$(pwd)/skills" ~/.agents/skills/agent-toolbox
 ```
 
 A copy stays independent of the checkout and must be updated manually. A symlink

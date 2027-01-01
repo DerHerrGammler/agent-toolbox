@@ -35,10 +35,10 @@ Back up conflicting files or configuration entries first.
 ```bash
 agent_dir="${XDG_CONFIG_HOME:-$HOME/.config}/opencode/agents"
 mkdir -p "$agent_dir"
-cp -i agents/orchestrator-team/agents/*.md "$agent_dir/"
+cp --remove-destination -i agents/orchestrator-team/agents/*.md "$agent_dir/"
 ```
 
-`cp -i` prompts before overwriting. Updates must be copied again.
+The copy command prompts before overwriting. Updates must be copied again.
 
 ### Global as symlinks
 

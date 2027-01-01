@@ -1,4 +1,5 @@
 ---
+# version: "0.2.0"
 description: Finds existing code and substantiates relationships with paths and line numbers; local read-only exploration only.
 mode: subagent
 model: openai/gpt-6-luna#low

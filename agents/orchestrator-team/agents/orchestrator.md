@@ -1,4 +1,5 @@
 ---
+# version: "0.2.0"
 description: Plans and delegates tasks, reviews results, and performs only tiny, low-risk changes itself.
 mode: primary
 model: openai/gpt-6.3-astra#high

@@ -1,4 +1,5 @@
 ---
+# version: "0.2.0"
 description: Handles small, well-defined tasks with a clear approach and limited uncertainty, including routine verification.
 mode: subagent
 model: openai/gpt-6-luna#medium

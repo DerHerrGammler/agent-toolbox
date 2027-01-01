@@ -1,4 +1,5 @@
 ---
+# version: "0.2.0"
 description: Handles exceptional reasoning requirements, complex invariants, and unusually difficult investigations.
 mode: subagent
 model: openai/gpt-6.3-astra#medium

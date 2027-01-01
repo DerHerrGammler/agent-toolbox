@@ -1,4 +1,5 @@
 ---
+# version: "0.2.0"
 description: Handles substantial reasoning requirements, difficult tradeoffs, complex interactions, and demanding investigations.
 mode: subagent
 model: openai/gpt-6.2-sol#high

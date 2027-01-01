@@ -1,4 +1,5 @@
 ---
+# version: "0.2.0"
 description: Researches external documentation and APIs from primary sources; delivers substantiated facts without file changes.
 mode: subagent
 model: openai/gpt-6.1-terra#medium
